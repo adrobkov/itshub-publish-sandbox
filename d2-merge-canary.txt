@@ -1,0 +1,2 @@
+Synthetic D2 negative merge probe only.
+This branch is not part of Issue #2 publication.
